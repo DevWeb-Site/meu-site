@@ -1,0 +1,68 @@
+#Texto {
+  color: green;
+  font-size: 70px;
+  position: relative;
+  top: 180px;
+  left: 85px;
+}
+#Tabela {
+  background-color: lightslategrey;
+  border-radius: 8px;
+  position: relative;
+  top: 300px;
+  left: center;
+  width: 475px;
+  height: 190px;
+}
+#Nome {
+  color: black;
+  font-size: 20px;
+  border-radius: 8px;
+  width: 420px;
+  height: 30px;
+}
+#Senha {
+  color: black;
+  font-size: 20px;
+  border-radius: 8px;
+  width: 420px;
+  height: 30px;
+}
+#Enviar {
+  background-color: darkslategrey;
+  color: white;
+  border-radius: 8px;
+  border-color: red;
+  transition: 0.3s;
+  width: 350px;
+  height: 50px;
+  position: relative;
+  top: 40px;
+  left: 60px;
+}
+#Enviar:hover {
+transform: scale(1.09);
+}
+#Tabela2 {
+  background-color: darkgrey;
+  border-radius: 10px;
+  border-color: blue;
+  position: relative;
+  top: -350px;
+  left: 0px;
+  height: 30px;
+}
+#nome {
+  color: black;
+  font-size: 20px;
+  position: relative;
+  top: 5px;
+  left: 5px;
+}
+#senha {
+  color: black;
+  font-size: 20px;
+  position: relative;
+  top: 5px;
+  left: 200px;
+}
